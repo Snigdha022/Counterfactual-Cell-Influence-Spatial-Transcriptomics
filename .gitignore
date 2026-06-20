@@ -1,0 +1,76 @@
+
+# .gitignore — BRCR Neighbor Influence Model
+
+
+# PYTHON
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+
+# JUPYTER NOTEBOOK
+
+.ipynb_checkpoints/
+# *.ipynb   
+
+
+# DATA FILES 
+
+# data/raw/*.h5ad
+# data/processed/*.h5ad
+# *.h5ad
+# *.h5
+
+
+# RESULTS 
+
+results/
+*.pkl
+*.pt
+*.csv
+*.png
+*.pdf
+*.svg
+*.html
+
+
+# IDE
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+
+# OS
+
+.DS_Store
+Thumbs.db
+*.log
+
+
+# GIT
+
+.git/
